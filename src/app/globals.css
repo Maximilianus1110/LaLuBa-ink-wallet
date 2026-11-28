@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --surface-base: #08080a;
+  --surface-lowest: #050506;
+  --surface-charcoal: #0e0e10;
+  --surface-card: #131315;
+  --surface-elevated: #1a1a1e;
+  --accent-neon-pink: #ff4c86;
+  --accent-blush: #eab8c9;
+  --accent-rose: #d9789b;
+  --text-bone: #f2f0f1;
+  --text-muted: #9a9598;
+  --hairline: rgba(255, 255, 255, 0.09);
+  --hairline-pink: rgba(255, 76, 134, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #08080a;
+  color: #f2f0f1;
+}
+
+body {
+  background-color: #08080a;
+  color: #f2f0f1;
+  font-family: var(--font-sans), "Plus Jakarta Sans", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-display), "Bodoni Moda", Georgia, serif;
+}
+
+.pink-noir-card {
+  background: #0e0e10;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pink-noir-card:hover {
+  border-color: rgba(255, 76, 134, 0.42);
+}
+
+.pink-noir-elevated {
+  background: #131315;
+  border: 1px solid rgba(255, 76, 134, 0.35);
+  box-shadow: 0 12px 32px -8px rgba(255, 76, 134, 0.18);
+}
+
+@keyframes stamp-pop {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.4;
+  }
+  60% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-stamp-pop {
+  animation: stamp-pop 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-height: 92dvh;
+  max-width: min(94vw, 44rem);
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #f2f0f1;
+}
+
+dialog::backdrop {
+  background: rgba(5, 5, 6, 0.86);
+  backdrop-filter: blur(14px);
+}

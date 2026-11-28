@@ -1,0 +1,28 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build & output
+/.next/
+/out/
+/build
+
+# Vercel
+.vercel
+
+# Env & TypeScript
+.env*.local
+.env
+*.tsbuildinfo
+next-env.d.ts
+
+# Runtime data & secrets
+/data/wallet-store.json
+*.pem
+service-account*.json
+
+# OS / Logs
+.DS_Store
+*.log
+npm-debug.log*
